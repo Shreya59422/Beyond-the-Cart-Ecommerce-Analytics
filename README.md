@@ -1,28 +1,33 @@
-# Beyond the Cart: End-to-End E-Commerce Analytics Project
+<p align="center">
+  <img src="assets/banner.png" width="100%">
+</p>
 
-An end-to-end Business Intelligence and Data Analytics project built using the **Olist Brazilian E-Commerce Dataset**. This project demonstrates the complete analytics lifecycle—from raw data exploration and SQL analysis to interactive Power BI dashboards—providing actionable business insights into sales, customers, products, sellers, payments, reviews, and delivery performance.
+<h1 align="center">
+Beyond the Cart
+</h1>
+
+<p align="center">
+End-to-End E-Commerce Analytics using Python, SQL and Power BI
+</p>
+
+<p align="center">
+
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![SQL](https://img.shields.io/badge/SQL-Progress%20OpenEdge-orange)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi)
+![GitHub](https://img.shields.io/badge/Git-Version%20Control-black?logo=github)
+
+</p>
+
+## Project Overview
+
+Beyond the Cart is an end-to-end e-commerce analytics project that demonstrates how raw transactional data can be transformed into actionable business insights using Python, SQL, and Power BI.
+
+The project follows the complete analytics lifecycle—from data understanding and cleaning to SQL-based business analysis, exploratory data analysis (EDA), and interactive dashboard development.
 
 ---
 
-# Project Overview
-
-Beyond the Cart was developed to simulate how a real e-commerce company can leverage data to improve decision-making.
-
-The project covers:
-
-- Data Understanding
-- Data Cleaning & Preparation
-- SQL Business Analysis
-- Exploratory Data Analysis using Python
-- Business Intelligence Reporting
-- Interactive Power BI Dashboard
-- Business Insights & KPI Tracking
-
----
-
-# Business Objectives
-
-This project answers key business questions such as:
+## Business Questions Addressed
 
 - Which product categories generate the highest revenue?
 - Which states contribute the most sales?
@@ -34,196 +39,146 @@ This project answers key business questions such as:
 
 ---
 
-# 🛠                                                     Tech Stack
+## Tech Stack
 
 | Technology | Purpose |
-|------------|----------|
+|------------|---------|
 | Python | Data Cleaning & EDA |
 | Pandas | Data Manipulation |
-| NumPy | Numerical Operations |
+| NumPy | Numerical Computing |
 | Matplotlib | Data Visualization |
-| SQL | Business Queries |
-| SQLite | Database |
-| Power BI | Dashboard Development |
+| SQL (Progress/OpenEdge) | Business Analysis |
+| Power BI | Interactive Dashboards |
 | DAX | KPI Calculations |
 | Power Query | Data Transformation |
 | Git & GitHub | Version Control |
 
 ---
 
-# 📂 Project Structure
+## Project Workflow
 
 ```text
-Beyond-the-Cart
-│
-├── data
-│ ├── raw
-│ └── cleaned
-│
-├── notebooks
-│ ├── 01_data_understanding.ipynb
-│ ├── 02_data_cleaning.ipynb
-│ ├── 03_executive_overview.ipynb
-│ ├── 04_customer_product_analysis.ipynb
-│ ├── 05_product_intelligence.ipynb
-│ ├── 06_seller_intelligence.ipynb
-│ └── 07_logistics_intelligence.ipynb
-│
-├── sql
-│ ├── 01_basic_sql.sql
-│ ├── 02_where_clause.sql
-│ ├── 03_orders_analysis.sql
-│ ├── 04_payments_analysis.sql
-│ ├── 05_product_analysis.sql
-│ ├── 06_customer_seller_logistics.sql
-│ └── 07_executive_business_intelligence.sql
-│
-├── powerbi
-│ └── Beyond_the_Cart_Ecommerce_Analytics.pbix
-│
-├── screenshots
-│
-├── reports
-│
-└── README.md
+Raw Dataset
+     │
+     ▼
+Data Understanding
+     │
+     ▼
+Data Cleaning
+     │
+     ▼
+Exploratory Data Analysis (Python)
+     │
+     ▼
+SQL Business Analysis
+     │
+     ▼
+Power BI Dashboard
+     │
+     ▼
+Business Insights
 ```
 
 ---
 
-# 📊 Dashboard Pages
+## Project Structure
 
-## 1️⃣ Executive Overview
-
-Provides an executive summary of the business using high-level KPIs and revenue trends.
-
-KPIs include:
-
-- Total Revenue
-- Total Orders
-- Total Customers
-- Average Order Value
-- Total Sellers
-- Average Rating
-
----
-
-## 2️⃣ Customer Analytics
-
-Analyzes customer behavior and satisfaction.
-
-Includes:
-
-- Customer Distribution
-- Customer Satisfaction
-- Payment Method Usage
-- Top Cities
-- Revenue by Payment Type
+```text
+Beyond-the-Cart/
+├── data/
+│   ├── raw/
+│   └── cleaned/
+├── notebooks/
+├── sql/
+├── powerbi/
+├── reports/
+├── screenshots/
+├── README.md
+└── .gitignore
+```
 
 ---
 
-## 3️⃣ Sales & Product Performance
+## Key Features
 
-Evaluates sales trends and product performance.
-
-Includes:
-
-- Revenue by Category
-- Top Sellers
-- Monthly Revenue Trend
-- Seller Revenue by State
-- Revenue Contribution by Category
+- End-to-end analytics workflow
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- SQL business analysis
+- Interactive Power BI dashboards
+- KPI tracking using DAX
+- Business insights for decision-making
 
 ---
 
-## 4️⃣ Delivery & Fulfillment Analytics
+## Dashboard Preview
 
-Tracks delivery efficiency and order fulfillment.
+### Executive Overview
 
-Includes:
+![Executive Overview](screenshots/executive_overview.png)
 
-- Delivered Orders
-- Cancellation Rate
-- Average Delivery Time
-- Delivery Trend
-- Review Score Distribution
-- Delivery Days Distribution
+### Customer Analytics
 
----
+![Customer Analytics](screenshots/customer_analytics.png)
 
-# 📈 Key KPIs
+### Sales & Product Performance
 
-- Total Revenue
-- Total Orders
-- Total Customers
-- Average Order Value
-- Revenue per Customer
-- Product Revenue
-- Average Rating
-- Delivered Orders
-- Cancelled Orders
-- Cancellation Rate
-- Average Delivery Time
+![Sales & Product Performance](screenshots/sales_product_performance.png)
+
+### Delivery & Fulfillment Analytics
+
+![Delivery & Fulfillment Analytics](screenshots/delivery_fulfillment_analytics.png)
 
 ---
 
-# 💡 Business Insights
+## Key Business Insights
 
-Some key findings from the analysis:
-
-- São Paulo contributes the highest revenue.
-- Credit Card is the most preferred payment method.
-- Health & Beauty is among the top-performing product categories.
-- Most customers give 5-star reviews.
-- Average delivery time is approximately 12.5 days.
-- Cancellation rate remains below 1%.
+- Revenue is concentrated in a few high-performing product categories.
+- Card payments are the most preferred payment method.
+- Customer satisfaction is strongly influenced by delivery performance.
+- A small number of sellers contribute significantly to overall revenue.
+- Sales exhibit seasonal trends across different months.
 
 ---
 
-# 🚀 Future Enhancements
+## Skills Demonstrated
 
-Potential improvements include:
+- Python
+- SQL
+- Power BI
+- DAX
+- Data Cleaning
+- Exploratory Data Analysis
+- Business Intelligence
+- Dashboard Design
+- Data Visualization
+- Problem Solving
 
-- Customer Segmentation (RFM Analysis)
-- Customer Churn Prediction
+---
+
+## Future Improvements
+
 - Sales Forecasting
-- Product Recommendation System
-- Inventory Optimization
-- Geographical Sales Analysis
+- Customer Segmentation
+- Customer Lifetime Value Analysis
+- Recommendation System
+- Predictive Analytics
 
 ---
 
-# 📸 Dashboard Preview
-
-## Executive Overview
-
-(Add screenshot)
-
-## Customer Analytics
-
-(Add screenshot)
-
-## Sales & Product Performance
-
-(Add screenshot)
-
-## Delivery & Fulfillment Analytics
-
-(Add screenshot)
-
----
-
-# 👩‍💻 Author
+## Author
 
 **Shreya Reddy S**
 
-B.Tech Computer Science (Data Analytics)
+Final-Year B.Tech Computer Science Engineering (Data Analytics)
 
 Alliance University
 
-LinkedIn: *(Add your profile)*
+GitHub: https://github.com/Shreya59422
 
-GitHub: *(Add your profile)*
+LinkedIn: https://www.linkedin.com/in/shreyareddys/
 
 ---
 
-⭐ If you found this project useful, consider giving this repository a star!
+If you found this project useful, consider giving this repository a ⭐.
+
