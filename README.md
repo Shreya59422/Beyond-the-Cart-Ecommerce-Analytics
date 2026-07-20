@@ -203,5 +203,5 @@ LinkedIn: https://www.linkedin.com/in/shreyareddys/
 
 ---
 
-If you found this project useful, consider giving this repository a ⭐.
+If you found this project useful, consider giving this repository a star.
 
