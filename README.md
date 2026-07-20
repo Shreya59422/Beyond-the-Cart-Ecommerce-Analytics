@@ -115,19 +115,19 @@ Beyond-the-Cart/
 
 ### Executive Overview
 
-![Executive Overview](screenshots/executive_overview.png)
+![Executive Overview](screenshots/Executive Overview.png)
 
 ### Customer Analytics
 
-![Customer Analytics](screenshots/customer_analytics.png)
+![Customer Analytics](screenshots/Customer Analytics.png )
 
 ### Sales & Product Performance
 
-![Sales & Product Performance](screenshots/sales_product_performance.png)
+![Sales & Product Performance](screenshots/Sales and product preformance.png )
 
 ### Delivery & Fulfillment Analytics
 
-![Delivery & Fulfillment Analytics](screenshots/delivery_fulfillment_analytics.png)
+![Delivery & Fulfillment Analytics](screenshots/Delivery and Fulfillment Analytics.png )
 
 ---
 
