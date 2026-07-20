@@ -115,19 +115,19 @@ Beyond-the-Cart/
 
 ### Executive Overview
 
-![Executive Overview](screenshots/Executive Overview.png)
+![Executive Overview](screenshots/executive_overview.png)
 
 ### Customer Analytics
 
-![Customer Analytics](screenshots/Customer Analytics.png )
+![Customer Analytics](screenshots/customer_analytics.png)
 
 ### Sales & Product Performance
 
-![Sales & Product Performance](screenshots/Sales and product preformance.png )
+![Sales & Product Performance](screenshots/sales_product_performance.png)
 
 ### Delivery & Fulfillment Analytics
 
-![Delivery & Fulfillment Analytics](screenshots/Delivery and Fulfillment Analytics.png )
+![Delivery & Fulfillment Analytics](screenshots/delivery_fulfillment_analytics.png)
 
 ---
 
@@ -138,6 +138,29 @@ Beyond-the-Cart/
 - Customer satisfaction is strongly influenced by delivery performance.
 - A small number of sellers contribute significantly to overall revenue.
 - Sales exhibit seasonal trends across different months.
+
+---
+
+## Results
+
+The project successfully transformed raw e-commerce transaction data into meaningful business insights through data cleaning, SQL analysis, and interactive Power BI dashboards.
+
+### Key Outcomes
+
+- Analyzed **99,441** customer orders from the Olist Brazilian E-Commerce dataset.
+- Developed **4 interactive Power BI dashboard pages** for business reporting.
+- Performed **Exploratory Data Analysis (EDA)** using Python to uncover trends and patterns.
+- Executed SQL queries to answer business questions related to customers, products, sellers, payments, and logistics.
+- Built KPI-driven dashboards to monitor revenue, customer behavior, sales performance, and delivery efficiency.
+
+### Business Insights Generated
+
+- Identified the highest revenue-generating product categories.
+- Determined the top-performing states based on sales revenue.
+- Evaluated seller performance and revenue contribution.
+- Analyzed customer purchasing behavior and payment preferences.
+- Measured delivery performance and customer satisfaction trends.
+- Created an interactive reporting solution to support data-driven business decisions.
 
 ---
 
