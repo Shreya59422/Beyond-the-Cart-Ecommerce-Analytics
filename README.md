@@ -143,24 +143,29 @@ Beyond-the-Cart/
 
 ## Results
 
-The project successfully transformed raw e-commerce transaction data into meaningful business insights through data cleaning, SQL analysis, and interactive Power BI dashboards.
+The project successfully transformed raw e-commerce transaction data into an interactive business intelligence solution using Python, SQL, and Power BI. By combining data cleaning, exploratory analysis, SQL-based business queries, and dashboard development, the project delivers actionable insights to support data-driven decision-making.
 
-### Key Outcomes
+---
+
+## Key Outcomes
 
 - Analyzed **99,441** customer orders from the Olist Brazilian E-Commerce dataset.
-- Developed **4 interactive Power BI dashboard pages** for business reporting.
-- Performed **Exploratory Data Analysis (EDA)** using Python to uncover trends and patterns.
-- Executed SQL queries to answer business questions related to customers, products, sellers, payments, and logistics.
+- Developed **4 interactive Power BI dashboard pages** for comprehensive business reporting.
+- Performed **Exploratory Data Analysis (EDA)** using Python to uncover trends, patterns, and customer behavior.
+- Executed SQL queries to analyze customers, products, sellers, payments, and logistics.
 - Built KPI-driven dashboards to monitor revenue, customer behavior, sales performance, and delivery efficiency.
+- Created an end-to-end analytics workflow integrating Python, SQL, and Power BI.
 
-### Business Insights Generated
+---
+
+## Business Insights
 
 - Identified the highest revenue-generating product categories.
 - Determined the top-performing states based on sales revenue.
 - Evaluated seller performance and revenue contribution.
 - Analyzed customer purchasing behavior and payment preferences.
 - Measured delivery performance and customer satisfaction trends.
-- Created an interactive reporting solution to support data-driven business decisions.
+- Built an interactive reporting solution that enables users to filter data by customer state, product category, payment type, and order status for deeper business analysis.
 
 ---
 
@@ -170,22 +175,25 @@ The project successfully transformed raw e-commerce transaction data into meanin
 - SQL
 - Power BI
 - DAX
-- Data Cleaning
-- Exploratory Data Analysis
-- Business Intelligence
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Business Intelligence & Reporting
 - Dashboard Design
 - Data Visualization
+- KPI Development
 - Problem Solving
+- Git & GitHub Version Control
 
 ---
 
 ## Future Improvements
 
-- Sales Forecasting
+- Sales Forecasting using Machine Learning
 - Customer Segmentation
-- Customer Lifetime Value Analysis
-- Recommendation System
-- Predictive Analytics
+- Customer Lifetime Value (CLV) Analysis
+- Product Recommendation System
+- Predictive Analytics for Sales & Demand Forecasting
+- Real-time Dashboard Integration
 
 ---
 
@@ -193,15 +201,13 @@ The project successfully transformed raw e-commerce transaction data into meanin
 
 **Shreya Reddy S**
 
-Final-Year B.Tech Computer Science Engineering (Data Analytics)
-
+Final-Year B.Tech in Computer Science Engineering (Data Analytics)  
 Alliance University
 
-GitHub: https://github.com/Shreya59422
+**GitHub:** https://github.com/Shreya59422
 
-LinkedIn: https://www.linkedin.com/in/shreyareddys/
+**LinkedIn:** https://www.linkedin.com/in/shreyareddys/
 
 ---
 
-If you found this project useful, consider giving this repository a star.
-
+If you found this project helpful or interesting, consider giving this repository a star. Your support is greatly appreciated!
